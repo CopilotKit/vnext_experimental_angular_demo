@@ -5,16 +5,14 @@ import {
   CopilotRuntime,
   createCopilotEndpoint,
   InMemoryAgentRunner,
-} from "@copilotkitnext/runtime";
-import { LangGraphAgent } from "@ag-ui/langgraph";
+} from "@copilotkit/runtime/v2";
+import { LangGraphHttpAgent } from "@copilotkit/runtime/langgraph";
 
 const runtime = new CopilotRuntime({
   agents: {
     // @ts-ignore
-    default: new LangGraphAgent({
-      deploymentUrl: "http://localhost:8123",
-      graphId: "starterAgent",
-      langsmithApiKey: "",
+    default: new LangGraphHttpAgent({
+      url: "http://localhost:8123",
     }),
   },
   runner: new InMemoryAgentRunner(),

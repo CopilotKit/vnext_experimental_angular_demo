@@ -4,6 +4,6 @@ __pycache__/
 .env
 .vercel
 
-# LangGraph API
-.langgraph_api
-node_modules/
+# python
+.venv/
+.langgraph_api/

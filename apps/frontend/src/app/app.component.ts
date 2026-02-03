@@ -1,16 +1,14 @@
 import { Component } from "@angular/core";
 import {
-  CopilotKitConfigDirective,
-  CopilotChatComponent,
+  CopilotChat,
 } from "@copilotkitnext/angular";
 
 @Component({
   selector: "app-root",
   standalone: true,
-  imports: [CopilotKitConfigDirective, CopilotChatComponent],
+  imports: [CopilotChat],
   template: `
     <div
-      [copilotkitConfig]="{ runtimeUrl: runtimeUrl }"
       style="height: 100vh; width: 100vw; margin: 0; padding: 0; overflow: hidden; display: block;"
     >
       <copilot-chat></copilot-chat>
